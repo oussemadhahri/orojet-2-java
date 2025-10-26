@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!-- Déclaration du type de document : HTML5 -->
+<html lang="en">
+  <!-- Balise racine avec langue anglaise -->
+  <head>
+    <!-- En-tête du document contenant les métadonnées -->
+    <meta charset="UTF-8" />
+    <!-- Définit l'encodage des caractères en UTF-8 pour supporter tous les caractères -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Assure un affichage responsive sur tous les appareils (mobile, tablette, desktop) -->
+    
+    <title>JavaScript Project java 2 - String, Array & Math Functions</title>
+    <!-- Titre de la page qui apparaît dans l'onglet du navigateur -->
+
+    <!-- Styles CSS embarqués pour la mise en page -->
+    <style>
+      /* Style global appliqué à tout le body de la page */
+      body {
+        font-family: Arial, sans-serif; /* Police sans-serif lisible */
+        background: #f8f9fa; /* Couleur de fond gris clair */
+        color: #333; /* Couleur du texte gris foncé */
+        padding: 20px; /* Espacement intérieur de 20px sur tous les côtés */
+      }
+      
+      /* Style du titre principal h1 */
+      h1 {
+        text-align: center; /* Centre le texte horizontalement */
+        color: #007bff; /* Couleur bleue Bootstrap */
+      }
+      
+      /* Style des sous-titres h2 */
+      h2 {
+        margin-top: 30px; /* Espacement de 30px au-dessus */
+        color: #444; /* Couleur gris moyen */
+      }
+      
+      /* Style des blocs de résultats (balise pre pour texte préformaté) */
+      pre {
+        background: #eee; /* Fond gris clair */
+        padding: 10px; /* Espacement intérieur de 10px */
+        border-radius: 8px; /* Coins arrondis de 8px */
+        overflow-x: auto; /* Ajoute une barre de défilement horizontale si nécessaire */
+      }
+      
+      /* Style du bouton d'exécution */
+      button {
+        background-color: #007bff; /* Fond bleu */
+        border: none; /* Pas de bordure */
+        color: white; /* Texte blanc */
+        padding: 10px 15px; /* Espacement intérieur : 10px vertical, 15px horizontal */
+        border-radius: 5px; /* Coins arrondis de 5px */
+        cursor: pointer; /* Curseur en forme de main au survol */
+        margin-top: 10px; /* Espacement de 10px au-dessus */
+      }
+      
+      /* Effet au survol du bouton */
+      button:hover {
+        background-color: #0056b3; /* Change la couleur en bleu plus foncé */
+      }
+    </style>
+  </head>
+  
+  <body>
+    <!-- Corps du document visible par l'utilisateur -->
+    
+    <!-- En-tête principal de la page -->
+    <h1>JavaScript Project java 2</h1>
+    <!-- Nom de l'auteur -->
+    <h3>By OUSSEMA</h3>
+
+    <!-- Section 1 : Fonctions de manipulation de chaînes de caractères -->
+    <h2>👉 String Manipulation Functions</h2>
+    <!-- Bloc pre avec id pour afficher les résultats des fonctions String -->
+    <pre id="stringOutput"></pre>
+
+    <!-- Section 2 : Fonctions de traitement des tableaux -->
+    <h2>👉 Array Functions</h2>
+    <!-- Bloc pre avec id pour afficher les résultats des fonctions Array -->
+    <pre id="arrayOutput"></pre>
+
+    <!-- Section 3 : Fonctions mathématiques -->
+    <h2>👉 Mathematical Functions</h2>
+    <!-- Bloc pre avec id pour afficher les résultats des fonctions Math -->
+    <pre id="mathOutput"></pre>
+
+    <!-- Bouton pour exécuter toutes les fonctions -->
+    <!-- L'attribut onclick appelle la fonction JavaScript runAll() définie dans project2.js -->
+    <button onclick="runAll()">Run All Functions</button>
+
+    <!-- Inclusion du fichier JavaScript externe -->
+    <!-- Placé à la fin du body pour s'assurer que le DOM est entièrement chargé -->
+    <!-- Cela garantit que les éléments HTML sont disponibles avant l'exécution du script -->
+    <script src="projectjava2.js"></script>
+  </body>
+</html>
